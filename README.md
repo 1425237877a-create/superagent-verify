@@ -1,2 +1,3 @@
 # superagent-verify
-dsh-superagent verification sandbox
+
+This repository is used too verify dsh-superagent.
